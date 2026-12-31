@@ -1,5 +1,10 @@
 # React Project Management Board
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Now-brightgreen?style=for-the-badge)](https://raw.githack.com/sameerjeez88-max/scalable-rbac-rest-api/main/react-project-management-board/demo/index.html)
+
+> 🚀 **Live Demo:** https://raw.githack.com/sameerjeez88-max/scalable-rbac-rest-api/main/react-project-management-board/demo/index.html — mobile-first interactive demo (demo data, no setup needed).
+
+
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Experience](https://img.shields.io/badge/Experience-22%2B_Years-orange?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/Projects-250%2B-blue?style=for-the-badge)
